@@ -4,6 +4,8 @@ But how exactly are you gonna make mods..? This is where this page comes in!
 
 **Because this documentation is still a WIP, I recommend reading the included mods' scripts instead (if it's readable enough) for referencing.**
 
+**Another note that the API may change significantly, and therefore none of the info here is quite 'final'.**
+
 ## Where are my mods.
 
 Options -> Mod Menu -> Congratition! You can exit out of it via your back or escape bind.
