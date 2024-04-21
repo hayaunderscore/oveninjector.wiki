@@ -109,6 +109,31 @@ This will load `assets/mu_lap3.ogg` and store a stream id for use with audio fun
 
 Music is a pain. Namely FMOD is still unavailable during this time (which might change...) but music isn't too much of a hassle unless you REALLY want to change a lot. If so, use a custom controller instead.
 
-Custom music can be handled via `scr_play_external_music(path)` and `scr_stop_external_music()`, which play and stop external music respectively. These also account for your volume config as well as the pause menu.
+Custom music can be handled via `scr_play_external_music(path)` and `scr_stop_external_music()`, which play and stop external music respectively. These also account for your volume config as well as the pause menu. Do note that `scr_play_external_music` will ALWAYS stop the current running FMOD music, though this may change.
 
 You can also instance `obj_musiccontroller` yourself, though I don't recommend it. Just use `obj_customcontroller` instead.
+
+### Mod-Specific Options
+
+You can now make players configure your mods via the `options` key in the `meta` block! Like so:
+
+```toml
+[meta]
+name="yeah"
+options="enable_something,another_toggle"
+```
+
+Pressing TAUNT on the mod menu while hovering an active mod will bring up the options related to that mod!
+
+![image](https://github.com/hayaunderscore/oveninjector/assets/126386046/5b7be629-b0d0-4899-92e3-c18b2c07d2d1)
+
+Options have a default value of zero, though these can be changed via the `options` block:
+
+```toml
+[options]
+enable_something="1"
+```
+
+`enable_something` will now be "ON" by default.
+
+You can access these via referencing the option name in your scripts.
