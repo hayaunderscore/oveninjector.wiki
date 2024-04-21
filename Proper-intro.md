@@ -2,6 +2,8 @@ So you just downloaded OvenInjector. Great! Now where are the mods, you may ask?
 
 But how exactly are you gonna make mods..? This is where this page comes in!
 
+**Because this documentation is still a WIP, I recommend reading the included mods' scripts instead (if it's readable enough) for referencing.**
+
 ## Where are my mods.
 
 Options -> Mod Menu -> Congratition! You can exit out of it via your back or escape bind.
@@ -137,3 +139,12 @@ enable_something="1"
 `enable_something` will now be "ON" by default.
 
 You can access these via referencing the option name in your scripts.
+
+```gml
+if enable_something
+    yeah();
+else
+    nah();
+```
+
+If the option `enable_something` is on, it'll call `yeah()` here, and if it's off, it will run `nah()` instead.
