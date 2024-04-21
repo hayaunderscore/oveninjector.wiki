@@ -148,3 +148,15 @@ else
 ```
 
 If the option `enable_something` is on, it'll call `yeah()` here, and if it's off, it will run `nah()` instead.
+
+Do note that this is NOT a global constant yet, and therefore is specified in the custom controller itself, so to access it within a `with` block be sure to prefix it with `other`.
+
+```gml
+with (obj_player)
+{
+    // This will error!
+    if enable_something { }
+    // This won't 
+    if other.enable_something { }
+}
+```
