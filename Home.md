@@ -1,5 +1,3 @@
-# Welcome to the OvenInjector documentation!
+# We have moved!
 
-This is the documentation for the Pizza Tower mod, OvenInjector, a mod loader for Pizza Tower inspired by ToppinLoader.
-
-This is still a WIP so please hold your horses!!!
+https://oveninjector.github.io/
